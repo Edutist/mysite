@@ -3,13 +3,14 @@
 ## Loyiha
 - Shaxzodbekning shaxsiy vizitka sayti: SAT Math o‘qituvchisi (~10 yil) va veb, ilova, biznes platformalar dasturchisi.
 - Kim uchun: SAT’ga tayyorlanayotgan o‘quvchilar, ota-onalar va loyiha buyurtmachilari.
-- Bo‘limlar: Hero, Men haqimda, Xizmatlar, Loyihalar, Aloqa (telefon va Telegram).
-- Jonli manzil: https://edutist.github.io/mysite/ — GitHub Pages; ochiq repo Edutist/mysite’ning main tarmog‘iga push qilinganda o‘zi yangilanadi.
+- Bo‘limlar: Hero, Men haqimda, Xizmatlar, Loyihalar (asosiysi — maktab va o‘quv markazlari uchun Eduform CRM), Fikrlar, Savol-javob, Aloqa.
+- Telegram: shaxsiy @edutist, Eduform uchun @eduformuz.
+- Jonli manzil: https://shaxzodbek.eduform.uz/ — GitHub Pages; ochiq repo Edutist/mysite’ning main tarmog‘iga push qilinganda o‘zi yangilanadi.
 
 ## Uslub
-- Ranglar: #FFFFFF, #E5E5E5, #FCA311 (oltin), #14213D (to‘q ko‘k), #000000; yorug‘ rejimda mayda oltin matn #9a5c00.
-- Yorug‘ va qorong‘i rejim bor; fon — tepada yumshoq ko‘k-oltin nur.
-- Shriftlar: sarlavhalar Source Serif 4, matn Inter.
+- Sayt Eduform uslubida (namuna: eduform.uz). Ranglar: #FAF6EC (fon), #FFFDF7 (karta), #3F7D20 (yashil), #C6F135 (laym), #1F2414 (matn).
+- Qorong‘i rejim: #09090B fon, #131316 karta, laym tugmalar. Yorug‘ rejimda laym ustida faqat qora matn.
+- Shrift: Manrope. Muhim so‘z ostida laym chiziq (`<mark>`), tugmalar dumaloq.
 - Ohang: professional, minimalist, ta’limiy; qisqa va aniq jumlalar.
 - Matn uch tilda (EN/UZ/RU, i18n.js): har o‘zgarish uchala tilda qilinadi.
 
